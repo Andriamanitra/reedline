@@ -565,7 +565,8 @@ impl Painter {
                 .queue(Clear(ClearType::FromCursorDown))?
                 .queue(Print(after_cursor))?;
         }
-        self.print_crlf()
+        //self.print_crlf()
+        Ok(())
     }
 
     /// Prints an external message
